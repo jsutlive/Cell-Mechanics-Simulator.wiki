@@ -1,7 +1,7 @@
 # Welcome
 Welcome to the MorphogenesisSimulationV2 wiki!
 
-This document describes the best way to create and maintain physics bodies and forces for use in this cell simulation tool.
+This document describes the best way to navigate, develop, and build upon the morphogenesis simulator.
 
 # Quick start
 
