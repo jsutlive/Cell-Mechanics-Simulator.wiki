@@ -15,7 +15,8 @@ The simulator uses a component pattern to make the system easy to expand and deb
 |-------------|--------------|------------|----------------------------------------|
 |public       |void          |setParent   |Attaches this component to a new entity |
 |public       |Component<T>  |getComponent|Returns a component of type specified   |
-**public void setParent(MonoBehavior parent), public void getComponent(Class componentClass), public void awake(), public void start(), public void earlyUpdate(), public void update(), public void lateUpdate(), public void onDestroy()**
+
+Other methods inherited by IBehavior.
 
 **Adding/ getting components:**
 Components are simply added by calling the addComponent(Component c) method from the base entity. The component can be returned as any applicable type. getComponent()
