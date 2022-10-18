@@ -15,5 +15,6 @@ Double click and run (requires Java 8 or later install)
 
 # Quick Links:
 
-Click [here](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/_new) to visit the API documentation
-Click [here](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Examples) for examples on using the code base
+Click [here](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/_new) to visit the API documentation.
+
+Click [here](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Examples) for examples on using the code base.
