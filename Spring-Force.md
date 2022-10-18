@@ -5,6 +5,15 @@
 
 **Spring Force** is a [component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component) which inherits from Force and applies a spring force to a group of edges assigned to it.
 
+## Fields
+
+|Accessibility|Type   |Field Name       |Description                                                                          |
+|-------------|-------|-----------------|-------------------------------------------------------------------------------------|
+|public       |float  |constant         |spring constant                                                                      |
+|public       |float  |targetLengthRatio|ratio which represent the resting length of the target divided by its original length|
+
+## Methods
+
 ## Physics/ Mathematics
 
 The spring equation can be denoted as
