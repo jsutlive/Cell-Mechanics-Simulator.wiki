@@ -11,6 +11,7 @@ The simulator uses a component pattern to make the system easy to expand and deb
 |protected    |Entity |parent    |The entity this component is attached to|
 
 ## Unique Methods:
+
 |Accessibility|Return Type   |Method Name |Description                             |
 |-------------|--------------|------------|----------------------------------------|
 |public       |void          |setParent   |Attaches this component to a new entity |
