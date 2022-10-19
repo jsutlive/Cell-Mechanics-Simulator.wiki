@@ -26,11 +26,18 @@
 ### Hooke's law
 
 The spring equation can be denoted as
+
 ```*F = -k(l - l<sub>0</sub>)*```
+
 Where *F* is the force applied by the spring, *k* is the spring's stiffness constant, *l* is the current length of the spring and *l<sub>0</sub>* is the resting length of the spring.
 
 ### Modification with *targetLengthRatio*
 
-We use the *targetLengthRatio* to provide a more easily tunable parameter across the model, where *l<sub>0</sub>* may be of different values depending on the position/ location of different nodes/ edges. With *r* representing *tragetLengthRatio* and *l<sub>start</sub>* representing the length at the time of the simulation start here, we calculate ```*l<sub>0</sub> = r (l<sub>start</sub>)``` and therefore, ``````*F = -k(l - r (l<sub>start</sub>))*```
+We use the *targetLengthRatio* to provide a more easily tunable parameter across the model, where *l<sub>0</sub>* may be of different values depending on the position/ location of different nodes/ edges. With *r* representing *tragetLengthRatio* and *l<sub>start</sub>* representing the length at the time of the simulation start here, we calculate 
+
+```*l<sub>0</sub> = r (l<sub>start</sub>)``` 
+and therefore, 
+
+```*F = -k(l - r (l<sub>start</sub>))*```
 
 
