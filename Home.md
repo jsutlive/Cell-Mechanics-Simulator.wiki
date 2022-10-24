@@ -17,6 +17,6 @@ Double click and run (requires Java 8 or later install)
 
 [Program Manual](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Program-Manual)
 
-[API Documentation](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/_new)
+[API Documentation](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/API)
 
 [Coding Examples](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Examples)
