@@ -4,6 +4,9 @@ Here is a list of all the documented classes in this project
 
 ## Framework:
 
+## Interfaces:
+[IBehavior](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/IBehavior)
+
 ## Components:
 [Component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component)
 
