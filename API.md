@@ -13,4 +13,6 @@ Here is a list of all the documented classes in this project
 [Component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component)
 
 ### Forces:
+[Force] (https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Force)
+
 [Spring Force](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Spring-Force)
