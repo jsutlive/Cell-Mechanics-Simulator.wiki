@@ -8,7 +8,7 @@ Abstract class
 
 ## Introduction 
 
-**Spring Force** is a [component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component) which inherits from Force and applies a spring force to a group of edges assigned to it.
+**Spring Force** is a [component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component) which inherits from [Force](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Force) and applies a spring force to a group of edges assigned to it.
 
 ## Fields
 
