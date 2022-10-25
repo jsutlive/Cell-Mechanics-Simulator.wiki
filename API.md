@@ -8,6 +8,7 @@ Here is a list of all the documented classes in this project
 [IBehavior](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/IBehavior)
 
 ### Classes:
+[Entity](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Entity)
 
 ## Components:
 [Component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component)
