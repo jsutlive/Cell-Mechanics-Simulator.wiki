@@ -1,4 +1,4 @@
-# Spring Force
+# Force
 
 Abstract class
 
