@@ -15,6 +15,7 @@ The simulator uses a component pattern to make the system easy to expand and deb
 |Accessibility|Return Type   |Method Name |Description                             |
 |-------------|--------------|------------|----------------------------------------|
 |public       |void          |setParent   |Attaches this component to a new entity |
+|public       |void          |removeSelf  |Removes this component from the entity  |
 |public       |Component<T>  |getComponent|Returns a component of type specified   |
 
 Other methods inherited by IBehavior.
