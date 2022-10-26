@@ -1,3 +1,7 @@
+# class Component
+
+Abstract class
+
 **Extends: N/A**
 
 **Implements: IBehavior**
