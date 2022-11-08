@@ -5,5 +5,7 @@ Check links here for instructions on how to use the most recent version of the m
 # Contents
 
 ## Getting Started
+To run the program, double-click the launcher .jar file in the explorer. Make sure you have at least Java 8 installed to be able to run the program.
 
 ## Exporting Data and Images
+Images can be exported from the simulation. To take a picture go to "File" -> "Export Image". An explorer/finder window will pop up, and you can export an image to that file location.
