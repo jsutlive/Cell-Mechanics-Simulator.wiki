@@ -1,6 +1,6 @@
 # Class Entity
 
-Abstract class
+Final class
 
 **extends N/A**
 
