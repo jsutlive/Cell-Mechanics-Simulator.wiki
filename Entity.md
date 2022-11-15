@@ -36,6 +36,6 @@ Abstract class
 
 ### Introduction
 
-Entities perform actions by having components attached to them. This method makes code much more legible and makes it easier to isolate problems in the system.
+Entities perform actions by having [components](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component) attached to them. This method makes code much more legible and makes it easier to isolate problems in the system.
 
 
