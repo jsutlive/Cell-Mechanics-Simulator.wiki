@@ -14,7 +14,6 @@ Abstract class
 
 |Accessibility |Type   |Field Name       |Description                                                                          |
 |--------------|-------|-----------------|-------------------------------------------------------------------------------------|
-|private,static|int    |_ID_COUNTER      |used to keep track of what the next ID number should be when building entities       |
 |private       |int    |uniqueID         |ID of this entity                                                                    |
 |private       |List<Component>|components|components that reference this entity and perform tasks during physics loop         |
 |private       |Tag    |tag              |can be used to identify "special" entities, such as the overall model, etc.
@@ -23,9 +22,7 @@ Abstract class
 
 |Accessibility|Return Type   |Method Name         |Description                             |
 |-------------|--------------|--------------------|----------------------------------------|
-|public,static|Entity (T)    |createObject        |creates an Entity of a specific inheriting class. Overflow provides option to add an initial component|
-|public,static|void          |resetGlobalID       |sets _ID_COUNTER to 0                   |
-|public,static|void          |setGlobalID         |sets uniqueID equal to _ID_COUNTER, increases value of _ID_COUNTER by 1|
+|public       |void          |setStateID          |sets uniqueID equal to value given as input|
 |public       |int           |getStateID          |returns uniqueID                        |
 |public       |Tag           |getTag              |returns a tag if one is assigned, null otherwise|
 |public       |void          |addTag              |adds a tag to this entity               |
