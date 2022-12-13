@@ -1,6 +1,4 @@
-# Class Entity
-
-Final class
+# Final Class Entity
 
 **extends N/A**
 
