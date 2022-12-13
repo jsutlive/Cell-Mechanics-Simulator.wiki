@@ -12,14 +12,14 @@ Final class
 
 ## Fields
 
-|Accessibility |Type   |Field Name       |Description                                                                           |
-|--------------|-------|-----------------|--------------------------------------------------------------------------------------|
-|public        |string |name             |name of the object as it appears in the inspector                                     |
-|private       |int    |uniqueID         |ID of this entity                                                                     |
+|Accessibility |Type           |Field Name       |Description                                                                           |
+|--------------|---------------|-----------------|--------------------------------------------------------------------------------------|
+|public        |string         |name             |name of the object as it appears in the inspector                                     |
+|private       |int            |uniqueID         |ID of this entity                                                                     |
 |private       |List<Component>|components|components that reference this entity and perform tasks during physics loop          |
-|private       |Tag    |tag              |can be used to identify "special" entities, such as the overall model, etc.           |
-|public        |Entity |parent           |returns an entity if this object has physics dependent on another entity, else is null|
-|public        |List<Entity>|children    |returns a list of entities if there are other entities dependent on this object, else is null|
+|private       |Tag            |tag              |can be used to identify "special" entities, such as the overall model, etc.           |
+|public        |Entity         |parent           |returns an entity if this object has physics dependent on another entity, else is null|
+|public        |List<Entity>   |children    |returns a list of entities if there are other entities dependent on this object, else is null|
 
 ## Methods
 
