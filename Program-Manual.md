@@ -7,7 +7,8 @@ Check links here for instructions on how to use the most recent version of the m
 ## Getting Started
 To run the program, double-click the launcher .jar file in the explorer. Make sure you have at least Java 8 installed to be able to run the program.
 
-## Grouping Objects
+## Managing Objects
+[Grouping Objects](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Grouping-Objects)
 You can easily group objects to more easily change physics. Each physics object can only be assigned to one group.
 To create a group, first click and drag around physics objects (such as the hexagonal cells in this image). The inspector on the left-hand side will indicate multiple entities have been selected. Click the "G" button at the top of the inspector pane to group the cells.
 <p align="center">
