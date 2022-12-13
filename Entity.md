@@ -23,12 +23,12 @@ Final class
 
 ## Methods
 
-|Accessibility|Return Type   |Method Name         |Description                             |
-|-------------|--------------|--------------------|----------------------------------------|
+|Accessibility|Return Type        |Method Name         |Description                        |
+|-------------|-------------------|--------------------|-----------------------------------|
 |public       |void          |setStateID          |sets uniqueID equal to value given as input|
 |public       |int           |getStateID          |returns uniqueID                        |
 |public       |Tag           |getTag              |returns a tag if one is assigned, null otherwise|
-|public       |void          |addTag              |adds a tag to this entity               |
+|public       |void          |addTag              |adds a tag to this entity          |
 |public       |void          |destroy             |removes object from physics/ render system and performs onDestroy() actions in all components|
 |public       |Component (T) |addComponent        |adds a component to the entity          |
 |public       |Component (T) |getComponent        |returns first available component of the requested type|
