@@ -32,6 +32,14 @@ Final class
 |public       |List<Component>|getComponents      |returns all components|
 |public       |void          |removeComponent     |remove component from entity
 
+## Events
+
+|Accessibility |Type   |Field Name       |Description                                                                          |
+|--------------|-------|-----------------|-------------------------------------------------------------------------------------|
+|public, static|Entity |onAddEntity      |Invoked when an entity is added to the scene                                         |
+|public, static|Entity |onRemoveEntity   |Invoked when an entity is removed from the scene                                     |
+
+
 ## Entity-Component System
 
 ### Introduction
