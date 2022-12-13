@@ -7,6 +7,9 @@ Check links here for instructions on how to use the most recent version of the m
 ## Getting Started
 To run the program, double-click the launcher .jar file in the explorer. Make sure you have at least Java 8 installed to be able to run the program.
 
+## Navigating the User Interface
+[Inspector](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Inspector-Panel)
+
 ## Managing Objects
 [Grouping Objects](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Grouping-Objects)
 
