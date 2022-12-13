@@ -46,4 +46,6 @@ Final class
 
 Entities perform actions by having [components](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component) attached to them. This method makes code much more legible and makes it easier to isolate problems in the system.
 
+### Examples
 
+See [this tutorial](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Example:-Working-with-components-and-entities) for an example on how to add components to entities in code
