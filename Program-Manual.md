@@ -12,6 +12,9 @@ To run the program, double-click the launcher .jar file in the explorer. Make su
 
 [Object Panel](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Object-Panel)
 
+## Loading presets
+Preset simulations can be loaded from the simulation, to load go to File->Load Preset
+
 ## Managing Objects
 [Grouping Objects](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Grouping-Objects)
 
