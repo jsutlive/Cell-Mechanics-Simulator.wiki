@@ -8,7 +8,7 @@ Different object types have different icons. Below are all the possible icons av
 
 ## Permanent Objects
 
-Physics: Click this to access the physics settings of the simulation.
+Physics: Click this to access the physics settings of the simulation. This is also where you can change save settings and load .csv batch files.
 
 Camera: Click this to access the main camera of the simulator.
 
