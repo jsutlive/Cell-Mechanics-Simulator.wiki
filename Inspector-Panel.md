@@ -12,3 +12,6 @@ The inspector panel exists in the left sidebar, and appears typically like this:
      style="float: left; margin-right: 10px;" />
 </p>
 
+The heading of the panel gives the name of the current selected entity. Additionally, there is a red "X" to delete the entity from the simulation. If multiple entities are selected, no name will be displayed; in its place the panel will instead display the number of unique entities selected. 
+
+Each block within the panel represents a different component.
