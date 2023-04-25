@@ -6,7 +6,7 @@ You can easily modify your simulations by adding and removing components from di
 
 To start, select a physics object or group of objects with the mouse or by selecting a group from any assigned groups.
 <p align="center">
-<img src="https://github.com/jsutlive/MorphogenesisSimulationV2/blob/master/assets/reference/tutorial_components_p1.png"
+<img src="https://github.com/jsutlive/Cell-Mechanics-Simulator/blob/master/assets/reference/tutorial_components_p1.png"
      alt="Select entity"
      width="750"
      style="float: left; margin-right: 10px;" />
