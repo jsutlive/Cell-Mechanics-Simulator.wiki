@@ -16,6 +16,7 @@ To run the program, double-click the launcher .jar file in the explorer. Make su
 Preset simulations can be loaded from the simulation, to load go to File->Load Preset
 
 ## Managing Objects
+[Adding or Modifying Behaviors](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Adding-or-Modifying-Behaviors-to-Objects)
 [Grouping Objects](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Grouping-Objects)
 
 ## Exporting Data and Images
