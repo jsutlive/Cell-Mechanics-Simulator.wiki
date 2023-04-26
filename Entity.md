@@ -50,3 +50,8 @@ Entities perform actions by having [components](https://github.com/jsutlive/Morp
 ### Examples
 
 See [this tutorial](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Example:-Working-with-components-and-entities) for an example on how to add components to entities in code
+
+## Entities and Program State
+
+When entities are created, they call the static event OnEntityAdded to signal to the state machine that a component has been added to the entity
+
