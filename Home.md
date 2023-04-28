@@ -7,11 +7,11 @@ This document describes the best way to navigate, develop, and build upon the mo
 
 ## Within a Java IDE:
 
-Build and run the "Launcher.java" file, which acts as the entry point
+Build and run the "Launcher.java" file, which acts as the entry point. 
 
 ## Using the standalone .jar:
 
-Double click and run (requires Java 8 or later install). Find the latest releases [here](https://github.com/jsutlive/Cell-Mechanics-Simulator/releases).
+Double click and run (requires Java 8 or later install). Find the latest releases [here](https://github.com/jsutlive/Cell-Mechanics-Simulator/releases). Here you can download the compiled versions of the program as well as a .zip file of the source code.
 
 # Quick Links:
 
