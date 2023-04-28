@@ -11,7 +11,7 @@ Build and run the "Launcher.java" file, which acts as the entry point
 
 ## Using the standalone .jar:
 
-Double click and run (requires Java 8 or later install)
+Double click and run (requires Java 8 or later install). Find the latest releases [here](https://github.com/jsutlive/Cell-Mechanics-Simulator/releases).
 
 # Quick Links:
 
