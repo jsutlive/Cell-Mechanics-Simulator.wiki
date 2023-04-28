@@ -1,7 +1,7 @@
 # Welcome
 Welcome to the Cell Mechanics Simulator wiki!
 
-This document describes the best way to navigate, develop, and build upon the morphogenesis simulator.
+This document describes the best way to navigate, develop, and build upon the codebase of this model framework.
 
 # Quick start
 
