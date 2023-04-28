@@ -1,5 +1,5 @@
 # Welcome
-Welcome to the MorphogenesisSimulationV2 wiki!
+Welcome to the Cell Mechanics Simulator wiki!
 
 This document describes the best way to navigate, develop, and build upon the morphogenesis simulator.
 
