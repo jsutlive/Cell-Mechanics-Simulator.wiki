@@ -53,11 +53,6 @@ public class MyNewComponent extends Component{
      public int bar;   //bar is public and can be modified in the GUI
      
      @Override
-     public void awake(){
-          foo = 5;
-     }
-
-     @Override
      public void onValidate(){
           foo = bar + 1;
      }
@@ -76,16 +71,77 @@ public class MyNewComponent extends Component{
      public int bar;   //bar is public and can be modified in the GUI
      
      @Override
-     public void awake(){
-          foo = 5;
-     }
-
-     @Override
      public void start(){
           foo = bar + 1;
      }
 }
 ```
+
+## Using the earlyUpdate, update, and lateUpdate to make changes per physics step
+
+To evolve forces over time, use earlyUpdate, update, and lateUpdate. Though technically you can use any of these methods to have a calculation evolve over time, there are some recommendations regarding their usage:
+
+lateUpdate should only be used when directly moving nodes.
+
+earlyUpdate should be used for "corrections", i.e. checking for non-manifold mesh structures/ self-intersection.
+
+update is used for changing physics forces.
+
+```java
+package Component;
+
+public class MyNewComponent extends Component{
+     int foo;
+     
+     @Override
+     public void update(){
+          foo = foo + 1;     // foo will increment every step
+     }
+}
+```
+
+## Using the onDestroy method to make a change when the object is destroyed
+
+If you want something to happen when this component is removed (or its parent object is destroyed), use the onDestroy method
+
+```java
+package Component;
+
+public class MyNewComponent extends Component{
+     
+     @Override
+     public void onDestroy(){
+          Debug.Log("I am destroyed");     //Log to console
+     }
+}
+```
+
+## Events and the console
+
+Using the events package as part of the repository, it is easy to subscribe and unsubscribe to events that can trigger your code to perform certain actions. It is best to subscribe to events in the awake method and unsubscribe to them in the onDestroy method to prevent memory leaks.
+
+```java
+package Component;
+
+public class MyNewComponent extends Component{
+     
+     @Override
+     public void awake(){
+          Foo.onSendInteger.subscribe(this::performWhenEventOccurs);
+     }
+
+     // perform a simple task, in this case our event needs to also require an integer so the types match.
+     private void performWhenEventOccurs(int i){
+          Debug.Log(String.valueOf(i));
+     }
+
+     @Override
+     public void onDestroy(){
+          Foo.onSendInteger.unsubscribe(this::performWhenEventOccurs);
+     }
+}
+```
+
 
 
 
