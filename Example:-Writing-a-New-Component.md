@@ -2,7 +2,7 @@ Writing new components is a simple way to add new behaviors to the system that c
 
 ## Inheriting from the base class
 
-To start, first make sure to inherit from the Component base class. You can also inherit from another component subclass, such as Mesh or Force.
+To start, first make sure to inherit from the Component base class. A template has been provided as part of this repository. To use it, select "Component (Cell Mechanics Simulator)" when writing a new script. You can also inherit from another component subclass, such as Mesh or Force.
 
 ```java
 package Component;
