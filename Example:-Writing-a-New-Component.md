@@ -26,7 +26,7 @@ public class MyNewComponent extends Component{
 
 ## Using the awake method to set an initial value for a variable
 
-The awake method is called when the instance of the behavior is created. If we want to set a default parameter, we can do so here. This method will not be called again.
+The awake method is called when the instance of the behavior is created. If we want to set a default parameter, we can do so here. This method will not be called again, even as the simulation changes states. There is another important use of the awake function, for subscribing to events, which will be detailed later.
 
 ```java
 package Component;
@@ -40,5 +40,52 @@ public class MyNewComponent extends Component{
      }
 }
 ```
+
+## Using the onValidate method to update a variable when a change is made in the GUI
+
+By declaring a variable as "public", you can edit it in the GUI. If you want changes in this variable to cause immediate recalculations/ changes to other variables, you need to use onValidate, which is called every time a GUI field is changed.
+
+```java
+package Component;
+
+public class MyNewComponent extends Component{
+     int foo;
+     public int bar;   //bar is public and can be modified in the GUI
+     
+     @Override
+     public void awake(){
+          foo = 5;
+     }
+
+     @Override
+     public void onValidate(){
+          foo = bar + 1;
+     }
+}
+```
+
+## Using the start method to run calculations at the start of a simulation
+
+If you don't need the calculation to happen immediately every time the GUI is called, setup calculations are best run during the start function. This function is run once prior to the update loop beginning.
+
+```java
+package Component;
+
+public class MyNewComponent extends Component{
+     int foo;
+     public int bar;   //bar is public and can be modified in the GUI
+     
+     @Override
+     public void awake(){
+          foo = 5;
+     }
+
+     @Override
+     public void start(){
+          foo = bar + 1;
+     }
+}
+```
+
 
 
