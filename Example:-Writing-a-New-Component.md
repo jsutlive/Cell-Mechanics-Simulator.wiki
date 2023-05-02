@@ -41,7 +41,7 @@ public class MyNewComponent extends Component{
 }
 ```
 
-## Using the onValidate method to update a variable when a change is made in the GUI
+## Using the onValidate method to recalculate parameters after a change in the GUI
 
 By declaring a variable as "public", you can edit it in the GUI. If you want changes in this variable to cause immediate recalculations/ changes to other variables, you need to use onValidate, which is called every time a GUI field is changed.
 
