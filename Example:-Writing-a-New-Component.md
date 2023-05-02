@@ -23,6 +23,7 @@ public class MyNewComponent extends Component{
 }
 
 ```
+Note: The template was made for IntelliJ IDEA, it may not be compatible with other IDEs such as Eclipse. If the template is not available, go to Settings->Editor->File and Code Templates, and make sure the Component template is available. If so, use the apply button to activate it.
 
 ## Using the awake method to set an initial value for a variable
 
