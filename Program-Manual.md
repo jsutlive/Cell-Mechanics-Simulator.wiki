@@ -22,3 +22,10 @@ Preset simulations can be loaded from the simulation, to load go to File->Load P
 
 ## Exporting Data and Images
 Images can be exported from the simulation. To take a picture go to "File" -> "Export Image". An explorer/finder window will pop up, and you can export an image to that file location.
+
+## Batch Files
+
+Create a batch file following this [template](https://github.com/jsutlive/Cell-Mechanics-Simulator/blob/master/BatchFileTemplate.csv). Then, when loading your simulation, go to the BatchManager component under physics settings (see [Adding or Modifying Behaviors](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Adding-or-Modifying-Behaviors-to-Objects)) and load the file. Make sure to select "use batch testing" to use the file!
+
+
+
