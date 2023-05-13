@@ -17,10 +17,9 @@ Note all interface methods are considered to be public
 
 |Return Type   |Method Name         |Description                             |
 |--------------|--------------------|----------------------------------------|
-|void          |awake               |initialize variables (on object construction)|
-|void          |start               |called once at the start of the simulation                 |
-|void          |update              |perform tasks every physics loop iteration|
-|void          |lateUpdate          |perform tasks every physics loop iteration, after all update tasks|
-|void          |earlyUpdate         |perform tasks every physics loop iteration, before all update tasks|
-|void          |onDestroy           |perform just prior to this object's removal|
-|void          |onValidate          |called after an object is updated externally (e.g., GUI) or after initial creation|
+|void          |add                 |add this to object pool of render system|
+|void          |remove              |remove from object pool of render system|
+|void          |render              |paint object to a Graphics object       |
+|void          |drawLine            |draw a line to the screen given a start point (vector), end point (vector), graphics object, and (optional) color 
+|void          |drawPolygon         |draw a polygon to the screen given a list of points(vectors) (in clockwise order), graphics object, and (optional) color
+|void          |drawCircle          |draw a circle to the screen from a given center vector, radius, graphics object, and (optional) color
