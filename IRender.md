@@ -3,6 +3,9 @@
 ## Introduction
 
 This interface is used for providing a mechanism to provide a rendering of the physics objects to the screen during the render loop.
+There are two events used for handling render addition to the state object, typically only the render system will need to reference these.
+For classes that extend the IRender method, it is best to call the add method during object creation (for components, do so in awake()), and 
+to call the remove method during object deletion (for components, do so in onDestroy()).
 
 ## Variables
 
