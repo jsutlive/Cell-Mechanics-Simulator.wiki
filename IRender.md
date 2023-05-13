@@ -9,10 +9,10 @@ to call the remove method during object deletion (for components, do so in onDes
 
 ## Variables
 
-|Type                 |Variable Name       |Description                             |
-|---------------------|--------------------|----------------------------------------|
-|EventHandler<IRender>|onRendererAdded     |called in the add method, used to add renderer reference to render system  |
-|EventHandler<IRender>|onRendererRemoved   |called in the remove method, used to remove renderer reference from the render system|
+|Accessibility |Type    |Variable Name       |Description                             |
+|--------------|--------|--------------------|----------------------------------------|
+|public        |IRender>|onRendererAdded     |called in the add method, used to add renderer reference to render system  |
+|public        |IRender>|onRendererRemoved   |called in the remove method, used to remove renderer reference from the render system|
 
 ## Methods
 
