@@ -12,7 +12,7 @@ Here is a list of all the documented classes in this project
 ### Classes:
 [Entity](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Entity)
 
-## Components:
+## Component:
 [Component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component)
 
 ### Forces:
