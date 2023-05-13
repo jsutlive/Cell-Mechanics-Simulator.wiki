@@ -7,6 +7,7 @@ Events make it simple to manage the relationships between the model (simulation 
 To create an event, you need to create an EventHandler object, designating one data type to be transferred using the event. See examples here:
 ```java
 public class MyEventClass{
+
      public EventHandler<Boolean> onPressedButton = new EventHandler<>();
      public EventHandler<Integer> onNumberChanged = new EventHandler<>(); 
      public EventHandler<Component> onChangeComponent = new EventHandler<>();
@@ -20,7 +21,9 @@ To unsubscribe
 
 ```java
 public class MySubscriberClass{
+
     MyEventClass event;
+
     public MySubscriberClass(){
         event = new MyEventClass();
         event.onPressedButton.subscribe(this::actionA);
