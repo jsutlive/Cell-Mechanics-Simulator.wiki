@@ -25,4 +25,4 @@ The simulator uses a component pattern to make the system easy to expand and deb
 Other methods inherited by IBehavior.
 
 ## Adding/ getting components:
-Components are simply added by calling the addComponent(Component c) method from the base entity. The component can be returned as any applicable type. getComponent(). To see a detailed description of how to work with components with code examples, click [here](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Example:-Working-with-components-and-entities)
+Components are simply added by calling the addComponent(Component c) method from the base entity. The component can be returned as any applicable type. getComponent(). To see a detailed description of how to work with components with code examples, click [here](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Example:-Working-with-components-and-entities).
