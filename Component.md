@@ -13,6 +13,7 @@ The simulator uses a component pattern to make the system easy to expand and deb
 |Accessibility|Type   |Field Name|Description                             |
 |-------------|-------|----------|----------------------------------------|
 |protected    |Entity |parent    |The entity this component is attached to|
+|protected    |boolean|enabled   |When true, this object is active in the simulation framework and will respond to calls from the system|
 
 ## Unique Methods:
 
@@ -20,7 +21,15 @@ The simulator uses a component pattern to make the system easy to expand and deb
 |-------------|--------------|------------|----------------------------------------|
 |public       |void          |setParent   |Attaches this component to a new entity |
 |public       |void          |removeSelf  |Removes this component from the entity  |
+|public       |boolean       |isEnabled   |Check status of this component|
+|public       |void          |setEnabled  |Enable or disable the component|
 |public       |Component<T>  |getComponent|Returns a component of type specified   |
+|public       |void          |changeFieldOnGUI| Method used by the GUI system to change specific fields in the class from GUI elements
+
+## Events
+|Accessibility |Type     |Variable Name       |Description                             |
+|--------------|---------|--------------------|----------------------------------------|
+|public        |Component|onComponentChanged  |alert GUI when a value has been changed |
 
 Other methods inherited by IBehavior.
 
