@@ -7,7 +7,7 @@ There are two events used for handling render addition to the state object, typi
 For classes that extend the IRender method, it is best to call the add method during object creation (for components, do so in awake()), and 
 to call the remove method during object deletion (for components, do so in onDestroy()).
 
-## Variables
+## Events
 
 |Accessibility |Type    |Variable Name       |Description                             |
 |--------------|--------|--------------------|----------------------------------------|
