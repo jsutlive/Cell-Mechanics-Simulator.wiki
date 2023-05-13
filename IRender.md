@@ -2,7 +2,14 @@
 
 ## Introduction
 
-This interface is used for controlling objects that exhibit behaviors in the physics loop
+This interface is used for providing a mechanism to provide a rendering of the physics objects to the screen during the render loop.
+
+## Variables
+
+|Type                 |Variable Name       |Description                             |
+|---------------------|--------------------|----------------------------------------|
+|EventHandler<IRender>|onRendererAdded     |called in the add method, used to add renderer reference to render system  |
+|EventHandler<IRender>|onRendererRemoved   |called in the remove method, used to remove renderer reference from the render system|
 
 ## Methods
 
