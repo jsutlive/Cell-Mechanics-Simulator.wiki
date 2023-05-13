@@ -7,6 +7,8 @@ Here is a list of all the documented classes in this project
 ### Interfaces:
 [IBehavior](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/IBehavior)
 
+[IRender](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRender)
+
 ### Classes:
 [Entity](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Entity)
 
