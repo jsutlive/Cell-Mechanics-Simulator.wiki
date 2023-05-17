@@ -6,6 +6,10 @@ Here is a list of all the documented classes in this project.
 
 
 ## Framework:
+### Events:
+[Event Handler](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/EventHandler)
+
+[IEvent](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IEvent)
 
 ### Object:
 [Entity](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Entity)
