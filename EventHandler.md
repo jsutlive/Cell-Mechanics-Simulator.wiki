@@ -1,5 +1,7 @@
 # class EventHandler
 
+Generic Class
+
 **Extends: N/A**
 
 **Implements: IEvent**
