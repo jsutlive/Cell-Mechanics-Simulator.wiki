@@ -4,7 +4,7 @@ Events make it simple to manage the relationships between the model (simulation 
 
 ## Create an event
 
-To create an event, you need to create an EventHandler object, designating one data type to be transferred using the event. See examples here:
+To create an event, you need to create an EventHandler object, designating one data type to be transferred using the event. Since EventHandler is a [generic class](https://docs.oracle.com/javase/tutorial/java/generics/types.html), this parameter must be placed within angle brackets on the left side of the assignment. See examples here:
 ```java
 public class MyEventClass{
 
