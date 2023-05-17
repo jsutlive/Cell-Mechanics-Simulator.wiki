@@ -22,3 +22,11 @@ Note we need to explicitly declare whether our node is 2D or 3D at some point be
 ## Edges:
 
 Edges do not require unique subclasses for 2D and 3D states, instead using references to either 2D or 3D nodes. This means interfacing with functions for edges in 2D and 3D systems is identical. Primary functions that may be used with edges are getLength() and getNormal(), which return the current length and normal of the edges, respectively. getRestingLength() returns the initial length of the edge by default; this value may be overridden in the case of active springs.
+
+Since edges also inherit from the IRigidbody interface, they can also have forces added to them using the same addForceVector(Vector vec) command. 
+```java
+    Node2D a, b;                                   // Create two Node2D nodes
+    Vector myForceVector = new Vector2f(1,2);      // Create a 2D vector where x = 1, y = 2
+    Edge edge = new Edge(a,b);                     // Create a new Edge
+    edge.addForceVector("my_force", myForceVector) // add force vector (name optional), moving nodes in the same direction.
+```
