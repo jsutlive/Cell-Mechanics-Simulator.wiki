@@ -7,15 +7,13 @@ Here is a list of all the documented classes in this project.
 
 ## Framework:
 
-### Interfaces:
-[IBehavior](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/IBehavior)
-
-[IRender](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRender)
-
+### Rigidbodies:
 [IRigidbody](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRigidbody)
 
-### Classes:
+### Object:
 [Entity](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Entity)
+
+[IBehavior](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/IBehavior)
 
 ## Component:
 [Component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component)
@@ -31,6 +29,9 @@ Here is a list of all the documented classes in this project.
 [Mesh Renderer](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Mesh-Renderer)
 
 [Object Renderer](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Object-Renderer)
+
+## Renderer
+[IRender](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRender)
 
 
 ## Utilities:
