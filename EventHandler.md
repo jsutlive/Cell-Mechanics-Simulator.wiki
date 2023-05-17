@@ -4,7 +4,7 @@
 
 **Implements: IEvent**
 
-This is a C#-style event handler system (with IEvent), ported to Java. It is a slightly altered script from Danilow's [C# Like Event Handlers Pattern in Java](https://www.codeproject.com/Tips/1178828/Csharp-Like-Event-Handlers-Pattern-in-Java). This class is [generic](https://docs.oracle.com/javase/tutorial/java/generics/types.html), meaning it is parameterized (the same way List, HashSet, etc. are). See more detailed information in the code examples [here](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Example:-Creating-and-Managing-Events).
+This is a C#-style event handler system (with IEvent), ported to Java. It is a slightly altered script from Danilow's [C# Like Event Handlers Pattern in Java](https://www.codeproject.com/Tips/1178828/Csharp-Like-Event-Handlers-Pattern-in-Java). This class is [generic](https://docs.oracle.com/javase/tutorial/java/generics/types.html), meaning it is parameterized (the same way List, HashSet, etc. are). 
 
 ## Fields:
 
@@ -24,6 +24,7 @@ This is a C#-style event handler system (with IEvent), ported to Java. It is a s
 |public       |void          |resetToDefaultColor |changes object color to *defaultColor*|
 
 ## How events work:
+See more detailed information in the code examples [here](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Example:-Creating-and-Managing-Events).
 
 ### Opening
 To create/ open an event, simply create an object, passing in a java class as the *type* or *parameter* of this class instance.
