@@ -7,13 +7,13 @@ Here is a list of all the documented classes in this project.
 
 ## Framework:
 
-### Rigidbodies:
-[IRigidbody](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRigidbody)
-
 ### Object:
 [Entity](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Entity)
 
 [IBehavior](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/IBehavior)
+
+### Rigidbodies:
+[IRigidbody](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRigidbody)
 
 ## Component:
 [Component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component)
