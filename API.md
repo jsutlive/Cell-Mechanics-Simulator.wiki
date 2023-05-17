@@ -12,6 +12,8 @@ Here is a list of all the documented classes in this project.
 
 [IRender](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRender)
 
+[IRigidbody](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRigidbody)
+
 ### Classes:
 [Entity](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Entity)
 
