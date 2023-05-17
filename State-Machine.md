@@ -45,6 +45,7 @@
 
 
 ### Simulation Timer and the Update Loop
+In conjunction with the [Entity](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Entity) class and methods, the simulation updates according to the fps set in the State Machine/ Engine *timer*. The diagram below shows the relationship between the 
 <p align="center">
 <img src="https://github.com/jsutlive/Cell-Mechanics-Simulator/blob/master/assets/reference/ProgramStateModel.jpg"
      alt="Program Flow and Object State Calls"
