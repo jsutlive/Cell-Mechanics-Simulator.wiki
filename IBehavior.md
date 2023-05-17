@@ -17,3 +17,12 @@ Note all interface methods are considered to be public
 |void          |earlyUpdate         |perform tasks every physics loop iteration, before all update tasks|
 |void          |onDestroy           |perform just prior to this object's removal|
 |void          |onValidate          |called after an object is updated externally (e.g., GUI) or after initial creation|
+
+## State Machine Calls of IBehavior Methods
+This is described in more detail in the [State Machine](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/State-Machine). The diagram below provides an overview of when these calls are made during program runtime.
+<p align="center">
+<img src="https://github.com/jsutlive/Cell-Mechanics-Simulator/blob/master/assets/reference/ProgramStateModel.jpg"
+     alt="Program Flow and Object State Calls"
+     width="750"
+     style="float: left; margin-right: 10px;" />
+</p>
