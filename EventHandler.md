@@ -6,7 +6,7 @@ Generic Class
 
 **Implements: IEvent**
 
-This is a C#-style event handler system (with IEvent), ported to Java. It is a slightly altered script from Danilow's [C# Like Event Handlers Pattern in Java](https://www.codeproject.com/Tips/1178828/Csharp-Like-Event-Handlers-Pattern-in-Java). This class is [generic](https://docs.oracle.com/javase/tutorial/java/generics/types.html), meaning it is parameterized (the same way List, HashSet, etc. are). Events provide an excellent way to separate and organize logic for different program systems such as data handling, rendering, and input. 
+This class is used to create event handlers to transmit data between systems. This is a C#-style event handler system (with IEvent), ported to Java. It is a slightly altered script from Danilow's [C# Like Event Handlers Pattern in Java](https://www.codeproject.com/Tips/1178828/Csharp-Like-Event-Handlers-Pattern-in-Java). This class is [generic](https://docs.oracle.com/javase/tutorial/java/generics/types.html), meaning it is parameterized (the same way List, HashSet, etc. are). Events provide an excellent way to separate and organize logic for different program systems such as data handling, rendering, and input. 
 
 ## Fields:
 
