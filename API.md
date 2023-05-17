@@ -19,6 +19,9 @@ Here is a list of all the documented classes in this project.
 ### Rigidbodies:
 [IRigidbody](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/IRigidbody)
 
+### States:
+[StateMachine](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/State-Machine)
+
 ## Component:
 [Component](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Component)
 
