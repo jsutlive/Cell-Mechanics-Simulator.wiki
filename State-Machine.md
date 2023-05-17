@@ -45,6 +45,14 @@
 
 
 ### Simulation Timer and the Update Loop
+<p align="center">
+<img src="https://github.com/jsutlive/Cell-Mechanics-Simulator/blob/master/assets/reference/ProgramStateModel.jpg"
+     alt="Program Flow and Object State Calls"
+     width="750"
+     style="float: left; margin-right: 10px;" />
+</p>
+
+
 
 
 
