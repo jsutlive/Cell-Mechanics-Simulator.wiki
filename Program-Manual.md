@@ -1,6 +1,8 @@
 # Cell Mechanics Simulator Program Manual
 
-Check links here for instructions on how to use the most recent version of the morphogenesis simulator GUI program
+Check links here for instructions on how to use the most recent version of the morphogenesis simulator GUI program.
+
+[Return To Home](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki)
 
 # Contents
 
