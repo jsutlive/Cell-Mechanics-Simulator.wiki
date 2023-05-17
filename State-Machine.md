@@ -42,10 +42,14 @@
 ## State Machine and State Pattern for Data Management
 
 ### States and Changing State
-
+A [state](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/State) simply manages what actions will be performed during the update loop of the state machine. This way, we can easily control the program logic without having to make a cumbersome number of conditional statements. Additionally, this pattern makes the program more scalable, allowing for additional states to be created if necessary while limiting the amount of rewriting to be done to other scripts.
 
 ### Simulation Timer and the Update Loop
-In conjunction with the [Entity](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Entity) class and methods, the simulation updates according to the fps set in the State Machine/ Engine *timer*. The diagram below shows the relationship between the 
+In conjunction with the [Entity](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Entity) class and methods, the simulation updates according to the fps set in the State Machine/ Engine *timer*. The diagram below shows the relationship between the object function calls, timing, and the update loop.
+
+**The Update Loop:** As described in the Engine class, the timer "ticks" periodically as determined by the frames per second (*fps*) variable as set by the user when creating a "Time" timer object. When each of these "ticks" occurs, this leads to the state machine, and eventually the state, calling *tick* as well. From there, any function within *tick* will be called (specifically looped over objects in the *allObjects* list), thus leading to repeated, periodic actions being performed by objects in the state machine. This behavior typically only occurs in the Run State, check the documentation here for more specific descriptions on how this is managed.
+
+
 <p align="center">
 <img src="https://github.com/jsutlive/Cell-Mechanics-Simulator/blob/master/assets/reference/ProgramStateModel.jpg"
      alt="Program Flow and Object State Calls"
