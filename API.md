@@ -28,10 +28,9 @@ Here is a list of all the documented classes in this project.
 [Spring Force](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Spring-Force)
 
 ### Rendering
-<p>
 [Mesh Renderer](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Mesh-Renderer)
+
 [Object Renderer](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Object-Renderer)
-</p>
 
 
 ## Utilities:
