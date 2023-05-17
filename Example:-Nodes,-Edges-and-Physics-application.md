@@ -28,6 +28,7 @@ Since edges also inherit from the IRigidbody interface, they can also have force
     Node2D a, b;                                   // Create two Node2D nodes
     Vector myForceVector = new Vector2f(1,2);      // Create a 2D vector where x = 1, y = 2
     Edge edge = new Edge(a,b);                     // Create a new Edge
+
     edge.addForceVector("my_force", myForceVector) // add force vector (name optional), moving nodes 
                                                    // in the same direction.
     edge.addConstrictionForceVector("my_force", myForceVector) // add force vector (name optional), 
