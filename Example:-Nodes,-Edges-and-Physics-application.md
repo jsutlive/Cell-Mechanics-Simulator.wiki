@@ -1,4 +1,4 @@
-# Introduction to the Physics System
+# Physics System Force Application
 
 This framework uses a system of nodes and edges as its primary method of applying physics. All forces are eventually applied to nodes, but edges can be used as a layer of abstraction.
 
