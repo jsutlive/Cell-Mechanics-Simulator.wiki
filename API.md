@@ -39,6 +39,9 @@ Here is a list of all the documented classes in this project.
 
 [Mesh Collider](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Mesh-Collider)
 
+### Mesh:
+[Mesh (base class)](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Mesh) 
+
 ### Rendering
 [Mesh Renderer](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Mesh-Renderer)
 
