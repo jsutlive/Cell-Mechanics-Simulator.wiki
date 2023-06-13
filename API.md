@@ -34,6 +34,11 @@ Here is a list of all the documented classes in this project.
 
 [Spring Force](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Spring-Force)
 
+### Collision:
+[Collider (base class)](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Collider)
+
+[Mesh Collider](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Mesh-Collider)
+
 ### Rendering
 [Mesh Renderer](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Mesh-Renderer)
 
