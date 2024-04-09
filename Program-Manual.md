@@ -23,7 +23,9 @@ Preset simulations can be loaded from the simulation, to load go to File->Load P
 [Grouping Objects](https://github.com/jsutlive/MorphogenesisSimulationV2/wiki/Grouping-Objects)
 
 ## Exporting Data and Images
-Images can be exported from the simulation. To take a picture go to "File" -> "Export Image". An explorer/finder window will pop up, and you can export an image to that file location.
+Images can be exported from the simulation. To take a picture go to "File" -> "Export Image". An explorer/finder window will pop up, and you can export an image to that file location. 
+
+For more detail information: [Using the save system](https://github.com/jsutlive/Cell-Mechanics-Simulator/wiki/Save-System)
 
 ## Batch Files
 
